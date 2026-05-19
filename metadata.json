@@ -1,0 +1,6 @@
+{
+  "name": "Namma-Kelsa",
+  "description": "A dignity-first labor marketplace for skilled workers to showcase their digital identity and get hired directly.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["Android", "Kotlin", "Firebase"]
+}

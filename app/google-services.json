@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "444553721588",
+    "project_id": "namma-kelsa-8c06e",
+    "storage_bucket": "namma-kelsa-8c06e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444553721588:android:3777855e769c54088610a1",
+        "android_client_info": {
+          "package_name": "com.nammakelsa.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3cd5Sq5laMvFIfz8sN6123QhjHKo3MmU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

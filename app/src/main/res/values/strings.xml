@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Namma-Kelsa</string>
+    <string name="worker_details">Worker Details</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="title_search">Search</string>
+    <string name="title_profile">My Profile</string>
+    <string name="search_hint">Find skilled workers (e.g. Painter)...</string>
+    <string name="available_text">Available for Work Today</string>
+    <string name="call_now">Call Now</string>
+    <string name="save_profile">Save Profile</string>
+    <string name="daily_rate_label">Daily Rate (₹)</string>
+    <string name="skill_type_label">Skill Type</string>
+</resources>

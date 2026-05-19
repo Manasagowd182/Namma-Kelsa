@@ -1,0 +1,40 @@
+{
+  "entities": {
+    "Worker": {
+      "title": "Worker",
+      "description": "A skilled worker profile",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "description": "Full name of the worker" },
+        "photoUrl": { "type": "string", "format": "uri", "description": "Profile photo URL" },
+        "skillType": { "type": "string", "description": "Type of skill (e.g. Painter, Tiler)" },
+        "dailyRate": { "type": "number", "description": "Daily wage rate" },
+        "location": { "type": "object", "description": "Geographical location {lat, lng}" },
+        "available": { "type": "boolean", "description": "Whether the worker is available today" },
+        "phone": { "type": "string", "description": "Contact phone number" },
+        "bio": { "type": "string", "description": "Short bio or description" }
+      },
+      "required": ["name", "skillType", "dailyRate", "phone", "available"]
+    },
+    "WorkSample": {
+      "title": "Work Sample",
+      "description": "A photo of past work",
+      "type": "object",
+      "properties": {
+        "imageUrl": { "type": "string", "format": "uri", "description": "URL of the work sample image" },
+        "uploadedAt": { "type": "string", "format": "date-time", "description": "Timestamp of upload" }
+      },
+      "required": ["imageUrl", "uploadedAt"]
+    }
+  },
+  "firestore": {
+    "/workers/{workerId}": {
+      "schema": "Worker",
+      "description": "Worker profiles"
+    },
+    "/workers/{workerId}/gallery/{sampleId}": {
+      "schema": "WorkSample",
+      "description": "Gallery of work samples for a worker"
+    }
+  }
+}
